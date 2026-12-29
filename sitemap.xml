@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Points to the path planner's own sitemap, which is kept in the vex-path-planner repository -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://yl-loaf.github.io/vex-path-planner/sitemap.xml</loc></sitemap>
+</sitemapindex>
