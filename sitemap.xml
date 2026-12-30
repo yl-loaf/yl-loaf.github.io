@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Points to the path planner's own sitemap, which is kept in the vex-path-planner repository -->
+<!-- Points to each site's own sitemap, which is kept in its repository: vex-path-planner and forgecad-site -->
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap><loc>https://yl-loaf.github.io/vex-path-planner/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://yl-loaf.github.io/forgecad-site/sitemap.xml</loc></sitemap>
 </sitemapindex>
